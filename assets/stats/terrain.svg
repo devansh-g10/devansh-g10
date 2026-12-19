@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="730" height="218" viewBox="0 0 730 218" role="img" aria-labelledby="title desc" font-family="Inter, Segoe UI, Arial, sans-serif">
-<title id="title">Contribution terrain</title><desc id="desc">Daily contribution counts from 2026-09-26 through 2026-12-18. Column height is proportional to daily contributions.</desc>
+<title id="title">Contribution terrain</title><desc id="desc">Daily contribution counts from 2026-09-27 through 2026-12-19. Column height is proportional to daily contributions.</desc>
 <defs>
   <linearGradient id="surface" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#14273d"/><stop offset=".48" stop-color="#0b182a"/><stop offset="1" stop-color="#17172e"/></linearGradient>
   <linearGradient id="spectrum"><stop stop-color="#70f5e4"/><stop offset=".55" stop-color="#72a1ff"/><stop offset="1" stop-color="#bd9bff"/></linearGradient>
@@ -17,257 +17,257 @@
   
   @media (prefers-reduced-motion:reduce) {* {animation:none!important}}
 </style>
-<rect x="1" y="1" width="728" height="216" rx="16" fill="url(#surface)" stroke="#364965"/><text x="26" y="29" font-size="12" fill="#bd9bff" font-family="IBM Plex Mono, Consolas, monospace" letter-spacing="1.5">CONTRIBUTION TERRAIN</text><g><title>2026-09-26 · 9</title>
-      <path d="M192 77.7l16 5v11.3l-16-5z" fill="#2b596e"/>
-      <path d="M208 82.7l16-5v11.3l-16 5z" fill="#1b3b51"/>
-      <path d="M208 72.7l16 5-16 5-16-5z" fill="#52bfb4"/></g><g><title>2026-10-03 · 4</title>
-      <path d="M212 89.8l16 5v5.0l-16-5z" fill="#2b596e"/>
-      <path d="M228 94.8l16-5v5.0l-16 5z" fill="#1b3b51"/>
-      <path d="M228 84.8l16 5-16 5-16-5z" fill="#348d94"/></g><g><title>2026-09-27 · 3</title>
-      <path d="M174 91.8l16 5v3.8l-16-5z" fill="#2b596e"/>
-      <path d="M190 96.8l16-5v3.8l-16 5z" fill="#1b3b51"/>
-      <path d="M190 86.8l16 5-16 5-16-5z" fill="#348d94"/></g><g><title>2026-10-10 · 3</title>
-      <path d="M232 96.8l16 5v3.8l-16-5z" fill="#2b596e"/>
-      <path d="M248 101.8l16-5v3.8l-16 5z" fill="#1b3b51"/>
-      <path d="M248 91.8l16 5-16 5-16-5z" fill="#348d94"/></g><g><title>2026-10-04 · 3</title>
-      <path d="M194 97.6l16 5v3.8l-16-5z" fill="#2b596e"/>
-      <path d="M210 102.6l16-5v3.8l-16 5z" fill="#1b3b51"/>
-      <path d="M210 92.6l16 5-16 5-16-5z" fill="#348d94"/></g><g><title>2026-09-28 · 1</title>
-      <path d="M156 100.9l16 5v1.3l-16-5z" fill="#2b596e"/>
-      <path d="M172 105.9l16-5v1.3l-16 5z" fill="#1b3b51"/>
-      <path d="M172 95.9l16 5-16 5-16-5z" fill="#245968"/></g><g><title>2026-10-17 · 5</title>
-      <path d="M252 100.1l16 5v6.3l-16-5z" fill="#2b596e"/>
-      <path d="M268 105.1l16-5v6.3l-16 5z" fill="#1b3b51"/>
-      <path d="M268 95.1l16 5-16 5-16-5z" fill="#348d94"/></g><g><title>2026-10-11 · 8</title>
-      <path d="M214 97.1l16 5v10.1l-16-5z" fill="#2b596e"/>
-      <path d="M230 102.1l16-5v10.1l-16 5z" fill="#1b3b51"/>
-      <path d="M230 92.1l16 5-16 5-16-5z" fill="#52bfb4"/></g><g><title>2026-10-05 · 4</title>
+<rect x="1" y="1" width="728" height="216" rx="16" fill="url(#surface)" stroke="#364965"/><text x="26" y="29" font-size="12" fill="#bd9bff" font-family="IBM Plex Mono, Consolas, monospace" letter-spacing="1.5">CONTRIBUTION TERRAIN</text><g><title>2026-09-27 · 3</title>
+      <path d="M192 85.2l16 5v3.8l-16-5z" fill="#2b596e"/>
+      <path d="M208 90.2l16-5v3.8l-16 5z" fill="#1b3b51"/>
+      <path d="M208 80.2l16 5-16 5-16-5z" fill="#348d94"/></g><g><title>2026-10-04 · 3</title>
+      <path d="M212 91.0l16 5v3.8l-16-5z" fill="#2b596e"/>
+      <path d="M228 96l16-5v3.8l-16 5z" fill="#1b3b51"/>
+      <path d="M228 86l16 5-16 5-16-5z" fill="#348d94"/></g><g><title>2026-09-28 · 1</title>
+      <path d="M174 94.3l16 5v1.3l-16-5z" fill="#2b596e"/>
+      <path d="M190 99.3l16-5v1.3l-16 5z" fill="#1b3b51"/>
+      <path d="M190 89.3l16 5-16 5-16-5z" fill="#245968"/></g><g><title>2026-10-11 · 8</title>
+      <path d="M232 90.5l16 5v10.1l-16-5z" fill="#2b596e"/>
+      <path d="M248 95.5l16-5v10.1l-16 5z" fill="#1b3b51"/>
+      <path d="M248 85.5l16 5-16 5-16-5z" fill="#52bfb4"/></g><g><title>2026-10-05 · 4</title>
+      <path d="M194 96.4l16 5v5.0l-16-5z" fill="#2b596e"/>
+      <path d="M210 101.4l16-5v5.0l-16 5z" fill="#1b3b51"/>
+      <path d="M210 91.4l16 5-16 5-16-5z" fill="#348d94"/></g><g><title>2026-09-29 · 0</title>
+      <path d="M156 102.2l16 5v0.0l-16-5z" fill="#2b596e"/>
+      <path d="M172 107.2l16-5v0.0l-16 5z" fill="#1b3b51"/>
+      <path d="M172 97.2l16 5-16 5-16-5z" fill="#1b3043"/></g><g><title>2026-10-18 · 11</title>
+      <path d="M252 92.6l16 5v13.8l-16-5z" fill="#2b596e"/>
+      <path d="M268 97.6l16-5v13.8l-16 5z" fill="#1b3b51"/>
+      <path d="M268 87.6l16 5-16 5-16-5z" fill="#70f5e4"/></g><g><title>2026-10-12 · 2</title>
+      <path d="M214 104.7l16 5v2.5l-16-5z" fill="#2b596e"/>
+      <path d="M230 109.7l16-5v2.5l-16 5z" fill="#1b3b51"/>
+      <path d="M230 99.7l16 5-16 5-16-5z" fill="#245968"/></g><g><title>2026-10-06 · 4</title>
       <path d="M176 103.0l16 5v5.0l-16-5z" fill="#2b596e"/>
       <path d="M192 108l16-5v5.0l-16 5z" fill="#1b3b51"/>
-      <path d="M192 98l16 5-16 5-16-5z" fill="#348d94"/></g><g><title>2026-09-29 · 0</title>
-      <path d="M138 108.8l16 5v0.0l-16-5z" fill="#2b596e"/>
-      <path d="M154 113.8l16-5v0.0l-16 5z" fill="#1b3b51"/>
-      <path d="M154 103.8l16 5-16 5-16-5z" fill="#1b3043"/></g><g><title>2026-10-24 · 6</title>
-      <path d="M272 104.7l16 5v7.5l-16-5z" fill="#2b596e"/>
-      <path d="M288 109.7l16-5v7.5l-16 5z" fill="#1b3b51"/>
-      <path d="M288 99.7l16 5-16 5-16-5z" fill="#52bfb4"/></g><g><title>2026-10-18 · 11</title>
+      <path d="M192 98l16 5-16 5-16-5z" fill="#348d94"/></g><g><title>2026-09-30 · 2</title>
+      <path d="M138 106.3l16 5v2.5l-16-5z" fill="#2b596e"/>
+      <path d="M154 111.3l16-5v2.5l-16 5z" fill="#1b3b51"/>
+      <path d="M154 101.3l16 5-16 5-16-5z" fill="#245968"/></g><g><title>2026-10-25 · 3</title>
+      <path d="M272 108.4l16 5v3.8l-16-5z" fill="#2b596e"/>
+      <path d="M288 113.4l16-5v3.8l-16 5z" fill="#1b3b51"/>
+      <path d="M288 103.4l16 5-16 5-16-5z" fill="#348d94"/></g><g><title>2026-10-19 · 11</title>
       <path d="M234 99.2l16 5v13.8l-16-5z" fill="#2b596e"/>
       <path d="M250 104.2l16-5v13.8l-16 5z" fill="#1b3b51"/>
-      <path d="M250 94.2l16 5-16 5-16-5z" fill="#70f5e4"/></g><g><title>2026-10-12 · 2</title>
-      <path d="M196 111.3l16 5v2.5l-16-5z" fill="#2b596e"/>
-      <path d="M212 116.3l16-5v2.5l-16 5z" fill="#1b3b51"/>
-      <path d="M212 106.3l16 5-16 5-16-5z" fill="#245968"/></g><g><title>2026-10-06 · 4</title>
-      <path d="M158 109.6l16 5v5.0l-16-5z" fill="#2b596e"/>
-      <path d="M174 114.6l16-5v5.0l-16 5z" fill="#1b3b51"/>
-      <path d="M174 104.6l16 5-16 5-16-5z" fill="#348d94"/></g><g><title>2026-09-30 · 2</title>
-      <path d="M120 112.9l16 5v2.5l-16-5z" fill="#2b596e"/>
-      <path d="M136 117.9l16-5v2.5l-16 5z" fill="#1b3b51"/>
-      <path d="M136 107.9l16 5-16 5-16-5z" fill="#245968"/></g><g><title>2026-10-31 · 6</title>
-      <path d="M292 110.5l16 5v7.5l-16-5z" fill="#2b596e"/>
-      <path d="M308 115.5l16-5v7.5l-16 5z" fill="#1b3b51"/>
-      <path d="M308 105.5l16 5-16 5-16-5z" fill="#52bfb4"/></g><g><title>2026-10-25 · 3</title>
-      <path d="M254 115.0l16 5v3.8l-16-5z" fill="#2b596e"/>
-      <path d="M270 120l16-5v3.8l-16 5z" fill="#1b3b51"/>
-      <path d="M270 110l16 5-16 5-16-5z" fill="#348d94"/></g><g><title>2026-10-19 · 11</title>
+      <path d="M250 94.2l16 5-16 5-16-5z" fill="#70f5e4"/></g><g><title>2026-10-13 · 1</title>
+      <path d="M196 112.5l16 5v1.3l-16-5z" fill="#2b596e"/>
+      <path d="M212 117.5l16-5v1.3l-16 5z" fill="#1b3b51"/>
+      <path d="M212 107.5l16 5-16 5-16-5z" fill="#245968"/></g><g><title>2026-10-07 · 7</title>
+      <path d="M158 105.8l16 5v8.8l-16-5z" fill="#2b596e"/>
+      <path d="M174 110.8l16-5v8.8l-16 5z" fill="#1b3b51"/>
+      <path d="M174 100.8l16 5-16 5-16-5z" fill="#52bfb4"/></g><g><title>2026-10-01 · 5</title>
+      <path d="M120 109.1l16 5v6.3l-16-5z" fill="#2b596e"/>
+      <path d="M136 114.1l16-5v6.3l-16 5z" fill="#1b3b51"/>
+      <path d="M136 104.1l16 5-16 5-16-5z" fill="#348d94"/></g><g><title>2026-11-01 · 5</title>
+      <path d="M292 111.7l16 5v6.3l-16-5z" fill="#2b596e"/>
+      <path d="M308 116.7l16-5v6.3l-16 5z" fill="#1b3b51"/>
+      <path d="M308 106.7l16 5-16 5-16-5z" fill="#348d94"/></g><g><title>2026-10-26 · 2</title>
+      <path d="M254 116.3l16 5v2.5l-16-5z" fill="#2b596e"/>
+      <path d="M270 121.3l16-5v2.5l-16 5z" fill="#1b3b51"/>
+      <path d="M270 111.3l16 5-16 5-16-5z" fill="#245968"/></g><g><title>2026-10-20 · 11</title>
       <path d="M216 105.8l16 5v13.8l-16-5z" fill="#2b596e"/>
       <path d="M232 110.8l16-5v13.8l-16 5z" fill="#1b3b51"/>
-      <path d="M232 100.8l16 5-16 5-16-5z" fill="#70f5e4"/></g><g><title>2026-10-13 · 1</title>
-      <path d="M178 119.1l16 5v1.3l-16-5z" fill="#2b596e"/>
-      <path d="M194 124.1l16-5v1.3l-16 5z" fill="#1b3b51"/>
-      <path d="M194 114.1l16 5-16 5-16-5z" fill="#245968"/></g><g><title>2026-10-07 · 7</title>
-      <path d="M140 112.4l16 5v8.8l-16-5z" fill="#2b596e"/>
-      <path d="M156 117.4l16-5v8.8l-16 5z" fill="#1b3b51"/>
-      <path d="M156 107.4l16 5-16 5-16-5z" fill="#52bfb4"/></g><g><title>2026-10-01 · 5</title>
-      <path d="M102 115.7l16 5v6.3l-16-5z" fill="#2b596e"/>
-      <path d="M118 120.7l16-5v6.3l-16 5z" fill="#1b3b51"/>
-      <path d="M118 110.7l16 5-16 5-16-5z" fill="#348d94"/></g><g><title>2026-11-07 · 3</title>
+      <path d="M232 100.8l16 5-16 5-16-5z" fill="#70f5e4"/></g><g><title>2026-10-14 · 4</title>
+      <path d="M178 115.4l16 5v5.0l-16-5z" fill="#2b596e"/>
+      <path d="M194 120.4l16-5v5.0l-16 5z" fill="#1b3b51"/>
+      <path d="M194 110.4l16 5-16 5-16-5z" fill="#348d94"/></g><g><title>2026-10-08 · 4</title>
+      <path d="M140 116.2l16 5v5.0l-16-5z" fill="#2b596e"/>
+      <path d="M156 121.2l16-5v5.0l-16 5z" fill="#1b3b51"/>
+      <path d="M156 111.2l16 5-16 5-16-5z" fill="#348d94"/></g><g><title>2026-10-02 · 3</title>
+      <path d="M102 118.2l16 5v3.8l-16-5z" fill="#2b596e"/>
+      <path d="M118 123.2l16-5v3.8l-16 5z" fill="#1b3b51"/>
+      <path d="M118 113.2l16 5-16 5-16-5z" fill="#348d94"/></g><g><title>2026-11-08 · 3</title>
       <path d="M312 120.0l16 5v3.8l-16-5z" fill="#2b596e"/>
       <path d="M328 125l16-5v3.8l-16 5z" fill="#1b3b51"/>
-      <path d="M328 115l16 5-16 5-16-5z" fill="#348d94"/></g><g><title>2026-11-01 · 5</title>
-      <path d="M274 118.3l16 5v6.3l-16-5z" fill="#2b596e"/>
-      <path d="M290 123.3l16-5v6.3l-16 5z" fill="#1b3b51"/>
-      <path d="M290 113.3l16 5-16 5-16-5z" fill="#348d94"/></g><g><title>2026-10-26 · 2</title>
+      <path d="M328 115l16 5-16 5-16-5z" fill="#348d94"/></g><g><title>2026-11-02 · 1</title>
+      <path d="M274 123.3l16 5v1.3l-16-5z" fill="#2b596e"/>
+      <path d="M290 128.3l16-5v1.3l-16 5z" fill="#1b3b51"/>
+      <path d="M290 118.3l16 5-16 5-16-5z" fill="#245968"/></g><g><title>2026-10-27 · 2</title>
       <path d="M236 122.9l16 5v2.5l-16-5z" fill="#2b596e"/>
       <path d="M252 127.9l16-5v2.5l-16 5z" fill="#1b3b51"/>
-      <path d="M252 117.9l16 5-16 5-16-5z" fill="#245968"/></g><g><title>2026-10-20 · 11</title>
-      <path d="M198 112.4l16 5v13.8l-16-5z" fill="#2b596e"/>
-      <path d="M214 117.4l16-5v13.8l-16 5z" fill="#1b3b51"/>
-      <path d="M214 107.4l16 5-16 5-16-5z" fill="#70f5e4"/></g><g><title>2026-10-14 · 4</title>
-      <path d="M160 122.0l16 5v5.0l-16-5z" fill="#2b596e"/>
-      <path d="M176 127l16-5v5.0l-16 5z" fill="#1b3b51"/>
-      <path d="M176 117l16 5-16 5-16-5z" fill="#348d94"/></g><g><title>2026-10-08 · 4</title>
-      <path d="M122 122.8l16 5v5.0l-16-5z" fill="#2b596e"/>
-      <path d="M138 127.8l16-5v5.0l-16 5z" fill="#1b3b51"/>
-      <path d="M138 117.8l16 5-16 5-16-5z" fill="#348d94"/></g><g><title>2026-10-02 · 3</title>
-      <path d="M84 124.8l16 5v3.8l-16-5z" fill="#2b596e"/>
-      <path d="M100 129.8l16-5v3.8l-16 5z" fill="#1b3b51"/>
-      <path d="M100 119.8l16 5-16 5-16-5z" fill="#348d94"/></g><g><title>2026-11-14 · 3</title>
-      <path d="M332 125.8l16 5v3.8l-16-5z" fill="#2b596e"/>
-      <path d="M348 130.8l16-5v3.8l-16 5z" fill="#1b3b51"/>
-      <path d="M348 120.8l16 5-16 5-16-5z" fill="#348d94"/></g><g><title>2026-11-08 · 3</title>
+      <path d="M252 117.9l16 5-16 5-16-5z" fill="#245968"/></g><g><title>2026-10-21 · 3</title>
+      <path d="M198 122.4l16 5v3.8l-16-5z" fill="#2b596e"/>
+      <path d="M214 127.4l16-5v3.8l-16 5z" fill="#1b3b51"/>
+      <path d="M214 117.4l16 5-16 5-16-5z" fill="#348d94"/></g><g><title>2026-10-15 · 9</title>
+      <path d="M160 115.7l16 5v11.3l-16-5z" fill="#2b596e"/>
+      <path d="M176 120.7l16-5v11.3l-16 5z" fill="#1b3b51"/>
+      <path d="M176 110.7l16 5-16 5-16-5z" fill="#52bfb4"/></g><g><title>2026-10-09 · 2</title>
+      <path d="M122 125.3l16 5v2.5l-16-5z" fill="#2b596e"/>
+      <path d="M138 130.3l16-5v2.5l-16 5z" fill="#1b3b51"/>
+      <path d="M138 120.3l16 5-16 5-16-5z" fill="#245968"/></g><g><title>2026-10-03 · 4</title>
+      <path d="M84 123.6l16 5v5.0l-16-5z" fill="#2b596e"/>
+      <path d="M100 128.6l16-5v5.0l-16 5z" fill="#1b3b51"/>
+      <path d="M100 118.6l16 5-16 5-16-5z" fill="#348d94"/></g><g><title>2026-11-15 · 5</title>
+      <path d="M332 123.3l16 5v6.3l-16-5z" fill="#2b596e"/>
+      <path d="M348 128.3l16-5v6.3l-16 5z" fill="#1b3b51"/>
+      <path d="M348 118.3l16 5-16 5-16-5z" fill="#348d94"/></g><g><title>2026-11-09 · 3</title>
       <path d="M294 126.6l16 5v3.8l-16-5z" fill="#2b596e"/>
       <path d="M310 131.6l16-5v3.8l-16 5z" fill="#1b3b51"/>
-      <path d="M310 121.6l16 5-16 5-16-5z" fill="#348d94"/></g><g><title>2026-11-02 · 1</title>
-      <path d="M256 129.9l16 5v1.3l-16-5z" fill="#2b596e"/>
-      <path d="M272 134.9l16-5v1.3l-16 5z" fill="#1b3b51"/>
-      <path d="M272 124.9l16 5-16 5-16-5z" fill="#245968"/></g><g><title>2026-10-27 · 2</title>
-      <path d="M218 129.5l16 5v2.5l-16-5z" fill="#2b596e"/>
-      <path d="M234 134.5l16-5v2.5l-16 5z" fill="#1b3b51"/>
-      <path d="M234 124.5l16 5-16 5-16-5z" fill="#245968"/></g><g><title>2026-10-21 · 3</title>
+      <path d="M310 121.6l16 5-16 5-16-5z" fill="#348d94"/></g><g><title>2026-11-03 · 3</title>
+      <path d="M256 127.4l16 5v3.8l-16-5z" fill="#2b596e"/>
+      <path d="M272 132.4l16-5v3.8l-16 5z" fill="#1b3b51"/>
+      <path d="M272 122.4l16 5-16 5-16-5z" fill="#348d94"/></g><g><title>2026-10-28 · 7</title>
+      <path d="M218 123.2l16 5v8.8l-16-5z" fill="#2b596e"/>
+      <path d="M234 128.2l16-5v8.8l-16 5z" fill="#1b3b51"/>
+      <path d="M234 118.2l16 5-16 5-16-5z" fill="#52bfb4"/></g><g><title>2026-10-22 · 3</title>
       <path d="M180 129.0l16 5v3.8l-16-5z" fill="#2b596e"/>
       <path d="M196 134l16-5v3.8l-16 5z" fill="#1b3b51"/>
-      <path d="M196 124l16 5-16 5-16-5z" fill="#348d94"/></g><g><title>2026-10-15 · 9</title>
-      <path d="M142 122.3l16 5v11.3l-16-5z" fill="#2b596e"/>
-      <path d="M158 127.3l16-5v11.3l-16 5z" fill="#1b3b51"/>
-      <path d="M158 117.3l16 5-16 5-16-5z" fill="#52bfb4"/></g><g><title>2026-10-09 · 2</title>
-      <path d="M104 131.9l16 5v2.5l-16-5z" fill="#2b596e"/>
-      <path d="M120 136.9l16-5v2.5l-16 5z" fill="#1b3b51"/>
-      <path d="M120 126.9l16 5-16 5-16-5z" fill="#245968"/></g><g><title>2026-11-21 · 4</title>
-      <path d="M352 130.4l16 5v5.0l-16-5z" fill="#2b596e"/>
-      <path d="M368 135.4l16-5v5.0l-16 5z" fill="#1b3b51"/>
-      <path d="M368 125.4l16 5-16 5-16-5z" fill="#348d94"/></g><g><title>2026-11-15 · 5</title>
-      <path d="M314 129.9l16 5v6.3l-16-5z" fill="#2b596e"/>
-      <path d="M330 134.9l16-5v6.3l-16 5z" fill="#1b3b51"/>
-      <path d="M330 124.9l16 5-16 5-16-5z" fill="#348d94"/></g><g><title>2026-11-09 · 3</title>
-      <path d="M276 133.2l16 5v3.8l-16-5z" fill="#2b596e"/>
-      <path d="M292 138.2l16-5v3.8l-16 5z" fill="#1b3b51"/>
-      <path d="M292 128.2l16 5-16 5-16-5z" fill="#348d94"/></g><g><title>2026-11-03 · 3</title>
-      <path d="M238 134.0l16 5v3.8l-16-5z" fill="#2b596e"/>
-      <path d="M254 139l16-5v3.8l-16 5z" fill="#1b3b51"/>
-      <path d="M254 129l16 5-16 5-16-5z" fill="#348d94"/></g><g><title>2026-10-28 · 7</title>
-      <path d="M200 129.8l16 5v8.8l-16-5z" fill="#2b596e"/>
-      <path d="M216 134.8l16-5v8.8l-16 5z" fill="#1b3b51"/>
-      <path d="M216 124.80000000000001l16 5-16 5-16-5z" fill="#52bfb4"/></g><g><title>2026-10-22 · 3</title>
-      <path d="M162 135.6l16 5v3.8l-16-5z" fill="#2b596e"/>
-      <path d="M178 140.6l16-5v3.8l-16 5z" fill="#1b3b51"/>
-      <path d="M178 130.6l16 5-16 5-16-5z" fill="#348d94"/></g><g><title>2026-10-16 · 2</title>
-      <path d="M124 137.7l16 5v2.5l-16-5z" fill="#2b596e"/>
-      <path d="M140 142.7l16-5v2.5l-16 5z" fill="#1b3b51"/>
-      <path d="M140 132.7l16 5-16 5-16-5z" fill="#245968"/></g><g><title>2026-11-28 · 10</title>
-      <path d="M372 128.6l16 5v12.6l-16-5z" fill="#2b596e"/>
-      <path d="M388 133.6l16-5v12.6l-16 5z" fill="#1b3b51"/>
-      <path d="M388 123.6l16 5-16 5-16-5z" fill="#70f5e4"/></g><g><title>2026-11-22 · 0</title>
-      <path d="M334 142.0l16 5v0.0l-16-5z" fill="#2b596e"/>
-      <path d="M350 147l16-5v0.0l-16 5z" fill="#1b3b51"/>
-      <path d="M350 137l16 5-16 5-16-5z" fill="#1b3043"/></g><g><title>2026-11-16 · 1</title>
-      <path d="M296 141.5l16 5v1.3l-16-5z" fill="#2b596e"/>
-      <path d="M312 146.5l16-5v1.3l-16 5z" fill="#1b3b51"/>
-      <path d="M312 136.5l16 5-16 5-16-5z" fill="#245968"/></g><g><title>2026-11-10 · 1</title>
-      <path d="M258 142.3l16 5v1.3l-16-5z" fill="#2b596e"/>
-      <path d="M274 147.3l16-5v1.3l-16 5z" fill="#1b3b51"/>
-      <path d="M274 137.3l16 5-16 5-16-5z" fill="#245968"/></g><g><title>2026-11-04 · 1</title>
+      <path d="M196 124l16 5-16 5-16-5z" fill="#348d94"/></g><g><title>2026-10-16 · 2</title>
+      <path d="M142 131.1l16 5v2.5l-16-5z" fill="#2b596e"/>
+      <path d="M158 136.1l16-5v2.5l-16 5z" fill="#1b3b51"/>
+      <path d="M158 126.1l16 5-16 5-16-5z" fill="#245968"/></g><g><title>2026-10-10 · 3</title>
+      <path d="M104 130.6l16 5v3.8l-16-5z" fill="#2b596e"/>
+      <path d="M120 135.6l16-5v3.8l-16 5z" fill="#1b3b51"/>
+      <path d="M120 125.6l16 5-16 5-16-5z" fill="#348d94"/></g><g><title>2026-11-22 · 0</title>
+      <path d="M352 135.4l16 5v0.0l-16-5z" fill="#2b596e"/>
+      <path d="M368 140.4l16-5v0.0l-16 5z" fill="#1b3b51"/>
+      <path d="M368 130.4l16 5-16 5-16-5z" fill="#1b3043"/></g><g><title>2026-11-16 · 1</title>
+      <path d="M314 134.9l16 5v1.3l-16-5z" fill="#2b596e"/>
+      <path d="M330 139.9l16-5v1.3l-16 5z" fill="#1b3b51"/>
+      <path d="M330 129.9l16 5-16 5-16-5z" fill="#245968"/></g><g><title>2026-11-10 · 1</title>
+      <path d="M276 135.7l16 5v1.3l-16-5z" fill="#2b596e"/>
+      <path d="M292 140.7l16-5v1.3l-16 5z" fill="#1b3b51"/>
+      <path d="M292 130.7l16 5-16 5-16-5z" fill="#245968"/></g><g><title>2026-11-04 · 1</title>
+      <path d="M238 136.5l16 5v1.3l-16-5z" fill="#2b596e"/>
+      <path d="M254 141.5l16-5v1.3l-16 5z" fill="#1b3b51"/>
+      <path d="M254 131.5l16 5-16 5-16-5z" fill="#245968"/></g><g><title>2026-10-29 · 6</title>
+      <path d="M200 131.1l16 5v7.5l-16-5z" fill="#2b596e"/>
+      <path d="M216 136.1l16-5v7.5l-16 5z" fill="#1b3b51"/>
+      <path d="M216 126.1l16 5-16 5-16-5z" fill="#52bfb4"/></g><g><title>2026-10-23 · 8</title>
+      <path d="M162 129.3l16 5v10.1l-16-5z" fill="#2b596e"/>
+      <path d="M178 134.3l16-5v10.1l-16 5z" fill="#1b3b51"/>
+      <path d="M178 124.30000000000001l16 5-16 5-16-5z" fill="#52bfb4"/></g><g><title>2026-10-17 · 5</title>
+      <path d="M124 133.9l16 5v6.3l-16-5z" fill="#2b596e"/>
+      <path d="M140 138.9l16-5v6.3l-16 5z" fill="#1b3b51"/>
+      <path d="M140 128.9l16 5-16 5-16-5z" fill="#348d94"/></g><g><title>2026-11-29 · 4</title>
+      <path d="M372 136.2l16 5v5.0l-16-5z" fill="#2b596e"/>
+      <path d="M388 141.2l16-5v5.0l-16 5z" fill="#1b3b51"/>
+      <path d="M388 131.2l16 5-16 5-16-5z" fill="#348d94"/></g><g><title>2026-11-23 · 4</title>
+      <path d="M334 137.0l16 5v5.0l-16-5z" fill="#2b596e"/>
+      <path d="M350 142l16-5v5.0l-16 5z" fill="#1b3b51"/>
+      <path d="M350 132l16 5-16 5-16-5z" fill="#348d94"/></g><g><title>2026-11-17 · 6</title>
+      <path d="M296 135.3l16 5v7.5l-16-5z" fill="#2b596e"/>
+      <path d="M312 140.3l16-5v7.5l-16 5z" fill="#1b3b51"/>
+      <path d="M312 130.3l16 5-16 5-16-5z" fill="#52bfb4"/></g><g><title>2026-11-11 · 5</title>
+      <path d="M258 137.3l16 5v6.3l-16-5z" fill="#2b596e"/>
+      <path d="M274 142.3l16-5v6.3l-16 5z" fill="#1b3b51"/>
+      <path d="M274 132.3l16 5-16 5-16-5z" fill="#348d94"/></g><g><title>2026-11-05 · 1</title>
       <path d="M220 143.1l16 5v1.3l-16-5z" fill="#2b596e"/>
       <path d="M236 148.1l16-5v1.3l-16 5z" fill="#1b3b51"/>
-      <path d="M236 138.1l16 5-16 5-16-5z" fill="#245968"/></g><g><title>2026-10-29 · 6</title>
-      <path d="M182 137.7l16 5v7.5l-16-5z" fill="#2b596e"/>
-      <path d="M198 142.7l16-5v7.5l-16 5z" fill="#1b3b51"/>
-      <path d="M198 132.7l16 5-16 5-16-5z" fill="#52bfb4"/></g><g><title>2026-10-23 · 8</title>
-      <path d="M144 135.9l16 5v10.1l-16-5z" fill="#2b596e"/>
-      <path d="M160 140.9l16-5v10.1l-16 5z" fill="#1b3b51"/>
-      <path d="M160 130.9l16 5-16 5-16-5z" fill="#52bfb4"/></g><g><title>2026-12-05 · 5</title>
-      <path d="M392 140.7l16 5v6.3l-16-5z" fill="#2b596e"/>
-      <path d="M408 145.7l16-5v6.3l-16 5z" fill="#1b3b51"/>
-      <path d="M408 135.7l16 5-16 5-16-5z" fill="#348d94"/></g><g><title>2026-11-29 · 4</title>
+      <path d="M236 138.1l16 5-16 5-16-5z" fill="#245968"/></g><g><title>2026-10-30 · 3</title>
+      <path d="M182 141.4l16 5v3.8l-16-5z" fill="#2b596e"/>
+      <path d="M198 146.4l16-5v3.8l-16 5z" fill="#1b3b51"/>
+      <path d="M198 136.4l16 5-16 5-16-5z" fill="#348d94"/></g><g><title>2026-10-24 · 6</title>
+      <path d="M144 138.5l16 5v7.5l-16-5z" fill="#2b596e"/>
+      <path d="M160 143.5l16-5v7.5l-16 5z" fill="#1b3b51"/>
+      <path d="M160 133.5l16 5-16 5-16-5z" fill="#52bfb4"/></g><g><title>2026-12-06 · 9</title>
+      <path d="M392 135.7l16 5v11.3l-16-5z" fill="#2b596e"/>
+      <path d="M408 140.7l16-5v11.3l-16 5z" fill="#1b3b51"/>
+      <path d="M408 130.7l16 5-16 5-16-5z" fill="#52bfb4"/></g><g><title>2026-11-30 · 4</title>
       <path d="M354 142.8l16 5v5.0l-16-5z" fill="#2b596e"/>
       <path d="M370 147.8l16-5v5.0l-16 5z" fill="#1b3b51"/>
-      <path d="M370 137.8l16 5-16 5-16-5z" fill="#348d94"/></g><g><title>2026-11-23 · 4</title>
-      <path d="M316 143.6l16 5v5.0l-16-5z" fill="#2b596e"/>
-      <path d="M332 148.6l16-5v5.0l-16 5z" fill="#1b3b51"/>
-      <path d="M332 138.6l16 5-16 5-16-5z" fill="#348d94"/></g><g><title>2026-11-17 · 6</title>
-      <path d="M278 141.9l16 5v7.5l-16-5z" fill="#2b596e"/>
-      <path d="M294 146.9l16-5v7.5l-16 5z" fill="#1b3b51"/>
-      <path d="M294 136.9l16 5-16 5-16-5z" fill="#52bfb4"/></g><g><title>2026-11-11 · 5</title>
-      <path d="M240 143.9l16 5v6.3l-16-5z" fill="#2b596e"/>
-      <path d="M256 148.9l16-5v6.3l-16 5z" fill="#1b3b51"/>
-      <path d="M256 138.9l16 5-16 5-16-5z" fill="#348d94"/></g><g><title>2026-11-05 · 1</title>
+      <path d="M370 137.8l16 5-16 5-16-5z" fill="#348d94"/></g><g><title>2026-11-24 · 5</title>
+      <path d="M316 142.3l16 5v6.3l-16-5z" fill="#2b596e"/>
+      <path d="M332 147.3l16-5v6.3l-16 5z" fill="#1b3b51"/>
+      <path d="M332 137.3l16 5-16 5-16-5z" fill="#348d94"/></g><g><title>2026-11-18 · 1</title>
+      <path d="M278 148.1l16 5v1.3l-16-5z" fill="#2b596e"/>
+      <path d="M294 153.1l16-5v1.3l-16 5z" fill="#1b3b51"/>
+      <path d="M294 143.1l16 5-16 5-16-5z" fill="#245968"/></g><g><title>2026-11-12 · 1</title>
+      <path d="M240 148.9l16 5v1.3l-16-5z" fill="#2b596e"/>
+      <path d="M256 153.9l16-5v1.3l-16 5z" fill="#1b3b51"/>
+      <path d="M256 143.9l16 5-16 5-16-5z" fill="#245968"/></g><g><title>2026-11-06 · 1</title>
       <path d="M202 149.7l16 5v1.3l-16-5z" fill="#2b596e"/>
       <path d="M218 154.7l16-5v1.3l-16 5z" fill="#1b3b51"/>
-      <path d="M218 144.7l16 5-16 5-16-5z" fill="#245968"/></g><g><title>2026-10-30 · 3</title>
-      <path d="M164 148.0l16 5v3.8l-16-5z" fill="#2b596e"/>
-      <path d="M180 153l16-5v3.8l-16 5z" fill="#1b3b51"/>
-      <path d="M180 143l16 5-16 5-16-5z" fill="#348d94"/></g><g><title>2026-12-12 · 3</title>
+      <path d="M218 144.7l16 5-16 5-16-5z" fill="#245968"/></g><g><title>2026-10-31 · 6</title>
+      <path d="M164 144.3l16 5v7.5l-16-5z" fill="#2b596e"/>
+      <path d="M180 149.3l16-5v7.5l-16 5z" fill="#1b3b51"/>
+      <path d="M180 139.3l16 5-16 5-16-5z" fill="#52bfb4"/></g><g><title>2026-12-13 · 3</title>
       <path d="M412 149.0l16 5v3.8l-16-5z" fill="#2b596e"/>
       <path d="M428 154l16-5v3.8l-16 5z" fill="#1b3b51"/>
-      <path d="M428 144l16 5-16 5-16-5z" fill="#348d94"/></g><g><title>2026-12-06 · 9</title>
-      <path d="M374 142.3l16 5v11.3l-16-5z" fill="#2b596e"/>
-      <path d="M390 147.3l16-5v11.3l-16 5z" fill="#1b3b51"/>
-      <path d="M390 137.3l16 5-16 5-16-5z" fill="#52bfb4"/></g><g><title>2026-11-30 · 4</title>
-      <path d="M336 149.4l16 5v5.0l-16-5z" fill="#2b596e"/>
-      <path d="M352 154.4l16-5v5.0l-16 5z" fill="#1b3b51"/>
-      <path d="M352 144.4l16 5-16 5-16-5z" fill="#348d94"/></g><g><title>2026-11-24 · 5</title>
-      <path d="M298 148.9l16 5v6.3l-16-5z" fill="#2b596e"/>
-      <path d="M314 153.9l16-5v6.3l-16 5z" fill="#1b3b51"/>
-      <path d="M314 143.9l16 5-16 5-16-5z" fill="#348d94"/></g><g><title>2026-11-18 · 1</title>
-      <path d="M260 154.7l16 5v1.3l-16-5z" fill="#2b596e"/>
-      <path d="M276 159.7l16-5v1.3l-16 5z" fill="#1b3b51"/>
-      <path d="M276 149.7l16 5-16 5-16-5z" fill="#245968"/></g><g><title>2026-11-12 · 1</title>
-      <path d="M222 155.5l16 5v1.3l-16-5z" fill="#2b596e"/>
-      <path d="M238 160.5l16-5v1.3l-16 5z" fill="#1b3b51"/>
-      <path d="M238 150.5l16 5-16 5-16-5z" fill="#245968"/></g><g><title>2026-11-06 · 1</title>
-      <path d="M184 156.3l16 5v1.3l-16-5z" fill="#2b596e"/>
-      <path d="M200 161.3l16-5v1.3l-16 5z" fill="#1b3b51"/>
-      <path d="M200 151.3l16 5-16 5-16-5z" fill="#245968"/></g><g><title>2026-12-13 · 3</title>
+      <path d="M428 144l16 5-16 5-16-5z" fill="#348d94"/></g><g><title>2026-12-07 · 7</title>
+      <path d="M374 144.8l16 5v8.8l-16-5z" fill="#2b596e"/>
+      <path d="M390 149.8l16-5v8.8l-16 5z" fill="#1b3b51"/>
+      <path d="M390 139.8l16 5-16 5-16-5z" fill="#52bfb4"/></g><g><title>2026-12-01 · 2</title>
+      <path d="M336 151.9l16 5v2.5l-16-5z" fill="#2b596e"/>
+      <path d="M352 156.9l16-5v2.5l-16 5z" fill="#1b3b51"/>
+      <path d="M352 146.9l16 5-16 5-16-5z" fill="#245968"/></g><g><title>2026-11-25 · 1</title>
+      <path d="M298 153.9l16 5v1.3l-16-5z" fill="#2b596e"/>
+      <path d="M314 158.9l16-5v1.3l-16 5z" fill="#1b3b51"/>
+      <path d="M314 148.9l16 5-16 5-16-5z" fill="#245968"/></g><g><title>2026-11-19 · 9</title>
+      <path d="M260 144.7l16 5v11.3l-16-5z" fill="#2b596e"/>
+      <path d="M276 149.7l16-5v11.3l-16 5z" fill="#1b3b51"/>
+      <path d="M276 139.7l16 5-16 5-16-5z" fill="#52bfb4"/></g><g><title>2026-11-13 · 6</title>
+      <path d="M222 149.3l16 5v7.5l-16-5z" fill="#2b596e"/>
+      <path d="M238 154.3l16-5v7.5l-16 5z" fill="#1b3b51"/>
+      <path d="M238 144.3l16 5-16 5-16-5z" fill="#52bfb4"/></g><g><title>2026-11-07 · 3</title>
+      <path d="M184 153.8l16 5v3.8l-16-5z" fill="#2b596e"/>
+      <path d="M200 158.8l16-5v3.8l-16 5z" fill="#1b3b51"/>
+      <path d="M200 148.8l16 5-16 5-16-5z" fill="#348d94"/></g><g><title>2026-12-14 · 3</title>
       <path d="M394 155.6l16 5v3.8l-16-5z" fill="#2b596e"/>
       <path d="M410 160.6l16-5v3.8l-16 5z" fill="#1b3b51"/>
-      <path d="M410 150.6l16 5-16 5-16-5z" fill="#348d94"/></g><g><title>2026-12-07 · 7</title>
-      <path d="M356 151.4l16 5v8.8l-16-5z" fill="#2b596e"/>
-      <path d="M372 156.4l16-5v8.8l-16 5z" fill="#1b3b51"/>
-      <path d="M372 146.4l16 5-16 5-16-5z" fill="#52bfb4"/></g><g><title>2026-12-01 · 2</title>
-      <path d="M318 158.5l16 5v2.5l-16-5z" fill="#2b596e"/>
-      <path d="M334 163.5l16-5v2.5l-16 5z" fill="#1b3b51"/>
-      <path d="M334 153.5l16 5-16 5-16-5z" fill="#245968"/></g><g><title>2026-11-25 · 1</title>
+      <path d="M410 150.6l16 5-16 5-16-5z" fill="#348d94"/></g><g><title>2026-12-08 · 8</title>
+      <path d="M356 150.1l16 5v10.1l-16-5z" fill="#2b596e"/>
+      <path d="M372 155.1l16-5v10.1l-16 5z" fill="#1b3b51"/>
+      <path d="M372 145.1l16 5-16 5-16-5z" fill="#52bfb4"/></g><g><title>2026-12-02 · 4</title>
+      <path d="M318 156.0l16 5v5.0l-16-5z" fill="#2b596e"/>
+      <path d="M334 161l16-5v5.0l-16 5z" fill="#1b3b51"/>
+      <path d="M334 151l16 5-16 5-16-5z" fill="#348d94"/></g><g><title>2026-11-26 · 1</title>
       <path d="M280 160.5l16 5v1.3l-16-5z" fill="#2b596e"/>
       <path d="M296 165.5l16-5v1.3l-16 5z" fill="#1b3b51"/>
-      <path d="M296 155.5l16 5-16 5-16-5z" fill="#245968"/></g><g><title>2026-11-19 · 9</title>
-      <path d="M242 151.3l16 5v11.3l-16-5z" fill="#2b596e"/>
-      <path d="M258 156.3l16-5v11.3l-16 5z" fill="#1b3b51"/>
-      <path d="M258 146.3l16 5-16 5-16-5z" fill="#52bfb4"/></g><g><title>2026-11-13 · 6</title>
-      <path d="M204 155.9l16 5v7.5l-16-5z" fill="#2b596e"/>
-      <path d="M220 160.9l16-5v7.5l-16 5z" fill="#1b3b51"/>
-      <path d="M220 150.9l16 5-16 5-16-5z" fill="#52bfb4"/></g><g><title>2026-12-14 · 3</title>
+      <path d="M296 155.5l16 5-16 5-16-5z" fill="#245968"/></g><g><title>2026-11-20 · 4</title>
+      <path d="M242 157.6l16 5v5.0l-16-5z" fill="#2b596e"/>
+      <path d="M258 162.6l16-5v5.0l-16 5z" fill="#1b3b51"/>
+      <path d="M258 152.6l16 5-16 5-16-5z" fill="#348d94"/></g><g><title>2026-11-14 · 3</title>
+      <path d="M204 159.6l16 5v3.8l-16-5z" fill="#2b596e"/>
+      <path d="M220 164.6l16-5v3.8l-16 5z" fill="#1b3b51"/>
+      <path d="M220 154.6l16 5-16 5-16-5z" fill="#348d94"/></g><g><title>2026-12-15 · 3</title>
       <path d="M376 162.2l16 5v3.8l-16-5z" fill="#2b596e"/>
       <path d="M392 167.2l16-5v3.8l-16 5z" fill="#1b3b51"/>
-      <path d="M392 157.2l16 5-16 5-16-5z" fill="#348d94"/></g><g><title>2026-12-08 · 8</title>
-      <path d="M338 156.7l16 5v10.1l-16-5z" fill="#2b596e"/>
-      <path d="M354 161.7l16-5v10.1l-16 5z" fill="#1b3b51"/>
-      <path d="M354 151.7l16 5-16 5-16-5z" fill="#52bfb4"/></g><g><title>2026-12-02 · 4</title>
-      <path d="M300 162.6l16 5v5.0l-16-5z" fill="#2b596e"/>
-      <path d="M316 167.6l16-5v5.0l-16 5z" fill="#1b3b51"/>
-      <path d="M316 157.6l16 5-16 5-16-5z" fill="#348d94"/></g><g><title>2026-11-26 · 1</title>
-      <path d="M262 167.1l16 5v1.3l-16-5z" fill="#2b596e"/>
-      <path d="M278 172.1l16-5v1.3l-16 5z" fill="#1b3b51"/>
-      <path d="M278 162.1l16 5-16 5-16-5z" fill="#245968"/></g><g><title>2026-11-20 · 4</title>
+      <path d="M392 157.2l16 5-16 5-16-5z" fill="#348d94"/></g><g><title>2026-12-09 · 4</title>
+      <path d="M338 161.8l16 5v5.0l-16-5z" fill="#2b596e"/>
+      <path d="M354 166.8l16-5v5.0l-16 5z" fill="#1b3b51"/>
+      <path d="M354 156.8l16 5-16 5-16-5z" fill="#348d94"/></g><g><title>2026-12-03 · 35</title>
+      <path d="M300 123.6l16 5v44.0l-16-5z" fill="#2b596e"/>
+      <path d="M316 128.6l16-5v44.0l-16 5z" fill="#1b3b51"/>
+      <path d="M316 118.6l16 5-16 5-16-5z" fill="#70f5e4"/></g><g><title>2026-11-27 · 6</title>
+      <path d="M262 160.9l16 5v7.5l-16-5z" fill="#2b596e"/>
+      <path d="M278 165.9l16-5v7.5l-16 5z" fill="#1b3b51"/>
+      <path d="M278 155.9l16 5-16 5-16-5z" fill="#52bfb4"/></g><g><title>2026-11-21 · 4</title>
       <path d="M224 164.2l16 5v5.0l-16-5z" fill="#2b596e"/>
       <path d="M240 169.2l16-5v5.0l-16 5z" fill="#1b3b51"/>
-      <path d="M240 159.2l16 5-16 5-16-5z" fill="#348d94"/></g><g><title>2026-12-15 · 3</title>
-      <path d="M358 168.8l16 5v3.8l-16-5z" fill="#2b596e"/>
-      <path d="M374 173.8l16-5v3.8l-16 5z" fill="#1b3b51"/>
-      <path d="M374 163.8l16 5-16 5-16-5z" fill="#348d94"/></g><g><title>2026-12-09 · 4</title>
-      <path d="M320 168.4l16 5v5.0l-16-5z" fill="#2b596e"/>
-      <path d="M336 173.4l16-5v5.0l-16 5z" fill="#1b3b51"/>
-      <path d="M336 163.4l16 5-16 5-16-5z" fill="#348d94"/></g><g><title>2026-12-03 · 35</title>
-      <path d="M282 130.2l16 5v44.0l-16-5z" fill="#2b596e"/>
-      <path d="M298 135.2l16-5v44.0l-16 5z" fill="#1b3b51"/>
-      <path d="M298 125.19999999999999l16 5-16 5-16-5z" fill="#70f5e4"/></g><g><title>2026-11-27 · 6</title>
-      <path d="M244 167.5l16 5v7.5l-16-5z" fill="#2b596e"/>
-      <path d="M260 172.5l16-5v7.5l-16 5z" fill="#1b3b51"/>
-      <path d="M260 162.5l16 5-16 5-16-5z" fill="#52bfb4"/></g><g><title>2026-12-16 · 0</title>
-      <path d="M340 179.2l16 5v0.0l-16-5z" fill="#2b596e"/>
-      <path d="M356 184.2l16-5v0.0l-16 5z" fill="#1b3b51"/>
-      <path d="M356 174.2l16 5-16 5-16-5z" fill="#1b3043"/></g><g><title>2026-12-10 · 6</title>
+      <path d="M240 159.2l16 5-16 5-16-5z" fill="#348d94"/></g><g><title>2026-12-16 · 0</title>
+      <path d="M358 172.6l16 5v0.0l-16-5z" fill="#2b596e"/>
+      <path d="M374 177.6l16-5v0.0l-16 5z" fill="#1b3b51"/>
+      <path d="M374 167.6l16 5-16 5-16-5z" fill="#1b3043"/></g><g><title>2026-12-10 · 6</title>
+      <path d="M320 165.9l16 5v7.5l-16-5z" fill="#2b596e"/>
+      <path d="M336 170.9l16-5v7.5l-16 5z" fill="#1b3b51"/>
+      <path d="M336 160.9l16 5-16 5-16-5z" fill="#52bfb4"/></g><g><title>2026-12-04 · 17</title>
+      <path d="M282 152.8l16 5v21.4l-16-5z" fill="#2b596e"/>
+      <path d="M298 157.8l16-5v21.4l-16 5z" fill="#1b3b51"/>
+      <path d="M298 147.8l16 5-16 5-16-5z" fill="#70f5e4"/></g><g><title>2026-11-28 · 10</title>
+      <path d="M244 162.4l16 5v12.6l-16-5z" fill="#2b596e"/>
+      <path d="M260 167.4l16-5v12.6l-16 5z" fill="#1b3b51"/>
+      <path d="M260 157.4l16 5-16 5-16-5z" fill="#70f5e4"/></g><g><title>2026-12-17 · 10</title>
+      <path d="M340 166.6l16 5v12.6l-16-5z" fill="#2b596e"/>
+      <path d="M356 171.6l16-5v12.6l-16 5z" fill="#1b3b51"/>
+      <path d="M356 161.6l16 5-16 5-16-5z" fill="#70f5e4"/></g><g><title>2026-12-11 · 6</title>
       <path d="M302 172.5l16 5v7.5l-16-5z" fill="#2b596e"/>
       <path d="M318 177.5l16-5v7.5l-16 5z" fill="#1b3b51"/>
-      <path d="M318 167.5l16 5-16 5-16-5z" fill="#52bfb4"/></g><g><title>2026-12-04 · 17</title>
-      <path d="M264 159.4l16 5v21.4l-16-5z" fill="#2b596e"/>
-      <path d="M280 164.4l16-5v21.4l-16 5z" fill="#1b3b51"/>
-      <path d="M280 154.4l16 5-16 5-16-5z" fill="#70f5e4"/></g><g><title>2026-12-17 · 10</title>
-      <path d="M322 173.2l16 5v12.6l-16-5z" fill="#2b596e"/>
-      <path d="M338 178.2l16-5v12.6l-16 5z" fill="#1b3b51"/>
-      <path d="M338 168.2l16 5-16 5-16-5z" fill="#70f5e4"/></g><g><title>2026-12-11 · 6</title>
-      <path d="M284 179.1l16 5v7.5l-16-5z" fill="#2b596e"/>
-      <path d="M300 184.1l16-5v7.5l-16 5z" fill="#1b3b51"/>
-      <path d="M300 174.1l16 5-16 5-16-5z" fill="#52bfb4"/></g><g><title>2026-12-18 · 5</title>
-      <path d="M304 186.1l16 5v6.3l-16-5z" fill="#2b596e"/>
-      <path d="M320 191.1l16-5v6.3l-16 5z" fill="#1b3b51"/>
-      <path d="M320 181.1l16 5-16 5-16-5z" fill="#348d94"/></g><text x="480" y="86" font-size="27" fill="#eff5ff" font-weight="600">Last 84 days</text><text x="481" y="115" font-size="16" fill="#a5b8d2" >Each tile is one day.</text><text x="481" y="142" font-size="16" fill="#a5b8d2" >Taller columns mark</text><text x="481" y="163" font-size="16" fill="#a5b8d2" >more contributions.</text><text x="26" y="198" font-size="11" fill="#a5b8d2" font-family="IBM Plex Mono, Consolas, monospace" letter-spacing="1.5">2026-09-26  —  2026-12-18</text>
+      <path d="M318 167.5l16 5-16 5-16-5z" fill="#52bfb4"/></g><g><title>2026-12-05 · 5</title>
+      <path d="M264 174.5l16 5v6.3l-16-5z" fill="#2b596e"/>
+      <path d="M280 179.5l16-5v6.3l-16 5z" fill="#1b3b51"/>
+      <path d="M280 169.5l16 5-16 5-16-5z" fill="#348d94"/></g><g><title>2026-12-18 · 11</title>
+      <path d="M322 172.0l16 5v13.8l-16-5z" fill="#2b596e"/>
+      <path d="M338 177l16-5v13.8l-16 5z" fill="#1b3b51"/>
+      <path d="M338 167l16 5-16 5-16-5z" fill="#70f5e4"/></g><g><title>2026-12-12 · 3</title>
+      <path d="M284 182.8l16 5v3.8l-16-5z" fill="#2b596e"/>
+      <path d="M300 187.8l16-5v3.8l-16 5z" fill="#1b3b51"/>
+      <path d="M300 177.8l16 5-16 5-16-5z" fill="#348d94"/></g><g><title>2026-12-19 · 2</title>
+      <path d="M304 189.9l16 5v2.5l-16-5z" fill="#2b596e"/>
+      <path d="M320 194.9l16-5v2.5l-16 5z" fill="#1b3b51"/>
+      <path d="M320 184.9l16 5-16 5-16-5z" fill="#245968"/></g><text x="480" y="86" font-size="27" fill="#eff5ff" font-weight="600">Last 84 days</text><text x="481" y="115" font-size="16" fill="#a5b8d2" >Each tile is one day.</text><text x="481" y="142" font-size="16" fill="#a5b8d2" >Taller columns mark</text><text x="481" y="163" font-size="16" fill="#a5b8d2" >more contributions.</text><text x="26" y="198" font-size="11" fill="#a5b8d2" font-family="IBM Plex Mono, Consolas, monospace" letter-spacing="1.5">2026-09-27  —  2026-12-19</text>
 </svg>
