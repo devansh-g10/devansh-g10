@@ -173,6 +173,47 @@ function projectCards() {
   }
 }
 
+function contributionCards() {
+  const contributions = [
+    ['nyay-setu', 'Nyay Setu', 'GIRLSCRIPT SUMMER OF CODE', '#888',
+      'I fixed clipped cards on mobile screens.',
+      'Cards now scroll horizontally without clipping.', cyan],
+    ['sevasetu', 'SevaSetu', 'BACKEND DEVELOPMENT', '#3',
+      'I added a check for overlapping bookings.',
+      'API tests cover conflicts and booking transitions.', violet],
+    ['borderguard', 'BorderGuard AI', 'CONTINUOUS INTEGRATION', '#2',
+      'I restored missing Python backend modules.',
+      'CI tests can import the modules they need.', blue]
+  ];
+  for (const [id, title, topic, pr, line1, line2, accent] of contributions) {
+    const description = `${title}, merged pull request ${pr}. ${line1} ${line2}`;
+    // Reuse the profile's existing motion and palette for a small merge diagram.
+    const merge = `<g class="float">`
+      + path('M12 8v40M40 8v8c0 14-28 10-28 24', accent, 2)
+      + path('M40 8v8c0 14-28 10-28 24', ink, 2, 'class="flow" stroke-dasharray="4 76"')
+      + [[12,8],[40,8],[12,48]].map(([x,y])=>dot(x,y,4,'#14273d',`stroke="${accent}" stroke-width="2"`)).join('')
+      + '</g>';
+    for (const mobile of [false, true]) {
+      const w = mobile ? 390 : 740, h = mobile ? 178 : 140;
+      const left = mobile ? 22 : 100;
+      const statusX = w - 127;
+      save(`contributions/${id}${mobile ? '-mobile' : ''}.svg`, w, h, title, description,
+        panel(w,h)
+        + (mobile ? '' : `<g transform="translate(27 51)">${merge}</g>`)
+        + caption(left,27,topic,accent,10)
+        + label(left,61,title,mobile ? 26 : 27,ink,'font-weight="650"')
+        + `<rect x="${statusX}" y="42" width="105" height="25" rx="12" fill="#172f45" stroke="#34536a"/>`
+        + dot(statusX+13,54,3,accent,'class="pulse"')
+        + caption(statusX+23,58,'MERGED '+pr,ink,9)
+        + label(left,mobile ? 91 : 89,line1,15,ink)
+        + label(left,mobile ? 113 : 111,line2,15,muted)
+        + (mobile ? path('M22 132H368','#354761')+label(22,157,'View merged pull request',13,muted) : '')
+        + path(mobile ? 'M350 158l12-12m-9 0h9v9' : 'M698 104l12-12m-9 0h9v9',accent,1.6)
+        + path(`M18 ${h-2}h${w-36}`,'url(#spectrum)',1.4,'class="flow" stroke-dasharray="68 12" opacity=".65"'));
+    }
+  }
+}
+
 function trim() {
   const traces=series(9,i=>path(waveform(1,44+i*2,898,26+i*2,i*.14),'url(#spectrum)',1,`opacity="${.22+i*.06}"`));
   save('animations/footer.svg',900,100,'Devansh Maheshwari','Flowing signal waves',panel(900,100)+traces
@@ -198,4 +239,5 @@ hero();
 terminal();
 skillCards();
 projectCards();
+contributionCards();
 trim();

@@ -10,7 +10,13 @@ I’m [Devansh Maheshwari](https://devanshmaheshwari.vercel.app/), a B.Tech stud
 
 <picture><source media="(max-width: 540px)" srcset="assets/animations/terminal-mobile.svg" /><img src="assets/animations/terminal.svg" width="100%" alt="I study computer science and engineering. I’m interested in computer vision, backend APIs and algorithms. I’m learning system design and how to test machine learning pipelines. I’d like to help maintain open-source Python tools." /></picture>
 
-During GirlScript Summer of Code, I fixed [clipped cards on Nyay Setu’s mobile site](https://github.com/viru0909-dev/nyay-setu-working/pull/888). I also added [a double-booking check and tests to SevaSetu](https://github.com/prateektiwari0037/SevaSetu/pull/3) and restored [Python modules required by BorderGuard AI’s tests](https://github.com/AnandRawat11/borderGuard-AI/pull/2). All three pull requests were merged.
+## Open-source contributions
+
+<a href="https://github.com/viru0909-dev/nyay-setu-working/pull/888"><picture><source media="(max-width: 540px)" srcset="assets/contributions/nyay-setu-mobile.svg" /><img src="assets/contributions/nyay-setu.svg" width="100%" alt="Nyay Setu, merged PR #888 during GirlScript Summer of Code. I fixed clipped cards on mobile screens so they scroll horizontally without clipping. View pull request." /></picture></a>
+
+<a href="https://github.com/prateektiwari0037/SevaSetu/pull/3"><picture><source media="(max-width: 540px)" srcset="assets/contributions/sevasetu-mobile.svg" /><img src="assets/contributions/sevasetu.svg" width="100%" alt="SevaSetu, merged PR #3. I added a check for overlapping bookings and API tests covering conflicts and booking transitions. View pull request." /></picture></a>
+
+<a href="https://github.com/AnandRawat11/borderGuard-AI/pull/2"><picture><source media="(max-width: 540px)" srcset="assets/contributions/borderguard-mobile.svg" /><img src="assets/contributions/borderguard.svg" width="100%" alt="BorderGuard AI, merged PR #2. I restored missing Python backend modules so CI tests can import the modules they need. View pull request." /></picture></a>
 
 ## Selected projects
 
