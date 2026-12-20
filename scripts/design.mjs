@@ -1,9 +1,9 @@
 import {ink, muted, cyan, violet, blue, mono, label, caption, path, dot, series, panel, save} from './svg.mjs';
 
 const roles = [
-  'Computer Science Engineering Student', 'AI & Machine Learning Enthusiast',
-  'Data Science Developer', 'Java & Python Programmer',
-  'DSA Problem Solver', 'Building Real-World Solutions'
+  'I contribute to open-source software', 'I explore computer vision and ML',
+  'I build APIs in Python', 'I fix mobile layout bugs',
+  'I test API changes', 'I practice algorithms in Java'
 ];
 
 function waveform(x, y, length, height, phase = 0) {
@@ -75,10 +75,10 @@ function hero() {
 
 function terminal() {
   const rows = [
-    ['study', 'B.Tech in Computer Science · GLA University'],
-    ['interests', 'Computer vision, NLP and algorithms'],
-    ['learning', 'Model training and system design'],
-    ['goal', 'Deploy reliable ML-backed services']
+    ['study', 'B.Tech in Computer Science and Engineering'],
+    ['interests', 'Computer vision, backend APIs and algorithms'],
+    ['learning', 'System design and testing ML pipelines'],
+    ['goal', 'Help maintain open-source Python tools']
   ];
   const lines = rows.map(([key,value],i) => caption(28,111+i*33,key,cyan,14)
     + label(168,111+i*33,value,18,ink)).join('');
@@ -111,14 +111,14 @@ const glyphs = {
   git:'M6 7v13m0-4c10 0 15-2 15-8M6 3a2 2 0 1 0 .1 0zM6 20a2 2 0 1 0 .1 0zM21 4a2 2 0 1 0 .1 0z'
 };
 const skills = [
-  ['languages','Programming languages','Java · Python · TypeScript · JavaScript','code'],
-  ['ml','AI & machine learning','PyTorch · OpenCV · scikit-learn','network'],
-  ['data','Data science','pandas · NumPy · Jupyter','chart'],
+  ['languages','Programming languages','Java · Python · JavaScript · TypeScript · SQL','code'],
+  ['ml','ML and computer vision','scikit-learn · OpenCV · PyTorch','network'],
+  ['data','Data analysis','pandas · NumPy · Jupyter','chart'],
   ['frontend','Frontend development','React · Vite · Tailwind CSS','web'],
-  ['backend','Backend development','FastAPI · Flask · Express','server'],
-  ['databases','Databases','DuckDB · MySQL · MongoDB','database'],
-  ['cloud','Cloud computing','Vercel deployments · GitHub Pages','cloud'],
-  ['tools','Developer tools','Git · GitHub Actions · Google Colab','git']
+  ['backend','Backend APIs','FastAPI · Flask · Express','server'],
+  ['databases','Databases','PostgreSQL · MySQL · DuckDB · MongoDB','database'],
+  ['cloud','Deployment','Vercel · GitHub Pages','cloud'],
+  ['tools','Development and testing','Git · GitHub Actions · Node.js test runner','git']
 ];
 function skillCards() {
   for (const [id,title,stack,icon] of skills) {
@@ -150,10 +150,10 @@ function projectArt(kind, accent) {
 }
 
 const projects = [
-  ['crowdsense','CrowdSense','TRANSIT ANALYTICS','Compare Delhi bus routes using ticket records,','timetables and predicted crowding.','Python · DuckDB · FastAPI · React','transit',cyan],
-  ['attendance','Smart Attendance','COMPUTER VISION','Recognize faces, record class attendance','and export reports by student or date.','Python · OpenCV · Flask · MySQL','attendance',violet],
-  ['forensight','ForenSight-AI','DOCUMENT FORENSICS','Inspect IDs and documents for signs of forgery','with OCR and image analysis.','Python · PyTorch · OpenCV · FastAPI','document',blue],
-  ['code-quest','Code Quest','DEVELOPER TOOLS','A full-stack coding challenge platform for','practising programming problems.','React · Vite · Express · MongoDB','code',cyan]
+  ['crowdsense','CrowdSense','TRANSIT ANALYTICS','I ranked Delhi bus trips by travel time, transfers','and crowding estimates from ticket records.','Python · DuckDB · FastAPI · React','transit',cyan],
+  ['attendance','Smart Attendance','COMPUTER VISION','I used face recognition to log attendance','and a daily check to skip duplicate entries.','Python · OpenCV · Flask · MySQL','attendance',violet],
+  ['forensight','ForenSight-AI','DOCUMENT FORENSICS','Our team used OCR and JPEG compression','analysis to flag possible edits to ID scans.','Python · PyTorch · OpenCV · FastAPI','document',blue],
+  ['code-quest','Code Quest','DEVELOPER TOOLS','I built a tool to search LeetCode and','GeeksforGeeks by topic and difficulty.','React · Vite · Express · MongoDB','code',cyan]
 ];
 function projectCards() {
   for (const [id,title,topic,line1,line2,stack,kind,accent] of projects) {
