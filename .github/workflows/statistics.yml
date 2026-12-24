@@ -26,4 +26,4 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ github.token }}
       - name: Publish changed SVGs
-        run: bash scripts/publish-assets.sh assets/stats/repositories.svg assets/stats/repositories-mobile.svg
+        run: bash scripts/publish-assets.sh assets/stats/repositories.svg assets/stats/repositories-mobile.svg scrapbook/notes.svg scrapbook/notes-mobile.svg

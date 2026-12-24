@@ -19,6 +19,22 @@ async function api(endpoint) {
   return (await request(base+endpoint)).json();
 }
 
+export async function mergedStats() {
+  const query=encodeURIComponent(`author:${owner} is:pr is:merged is:public`);
+  const repos=new Set(), pulls=new Set();
+  for (let page=1; page<=10; page++) {
+    const result=await api(`/search/issues?q=${query}&per_page=100&page=${page}`);
+    if (result.incomplete_results) throw Error('Incomplete GitHub search');
+    for (const item of result.items) {
+      pulls.add(item.id);
+      repos.add(item.repository_url);
+    }
+    if (pulls.size===result.total_count) return [pulls.size,repos.size];
+    if (result.items.length<100) break;
+  }
+  throw Error('Cannot verify the full merged PR count');
+}
+
 export async function repositoryStats() {
   const repos = [];
   for (let page=1; ; page++) {
