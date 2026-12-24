@@ -1,12 +1,30 @@
+<picture><source media="(max-width: 540px)" srcset="scrapbook/hello-mobile.svg" /><img src="scrapbook/hello.svg" width="100%" alt="Devansh Maheshwari, CSE at GLA University, Mathura. I build computer vision tools and Python APIs, and contribute to open source. Python, Java and TypeScript." /></picture>
+
 <p align="center">
-  <picture><source media="(max-width: 540px)" srcset="assets/banners/hero-mobile.svg" /><img src="assets/banners/hero.svg" width="100%" alt="Devansh Maheshwari, B.Tech CSE student at GLA University, Mathura. I contribute to open source, build and test Python APIs, fix mobile layouts, explore computer vision and machine learning, and practice algorithms in Java." /></picture>
+  <a href="https://devanshmaheshwari.vercel.app/"><img src="scrapbook/portfolio.svg" width="24%" alt="my website" /></a>
+  <a href="https://www.linkedin.com/in/devansh-maheshwari-59b46a219/"><img src="scrapbook/linkedin.svg" width="24%" alt="LinkedIn" /></a>
+  <a href="https://leetcode.com/u/Devansh_Maheshwari13/"><img src="scrapbook/leetcode.svg" width="24%" alt="LeetCode" /></a>
+  <a href="mailto:devanshmaheshwari3011@gmail.com"><img src="scrapbook/email.svg" width="24%" alt="write to me" /></a>
 </p>
 
-I’m [Devansh Maheshwari](https://devanshmaheshwari.vercel.app/), a B.Tech student in Computer Science and Engineering at GLA University, Mathura. I build Python APIs for machine learning projects. I [wrote tests for CrowdSense](https://github.com/devansh-g10/CrowdSense/blob/main/tests/test_journey_crowding.py) so it won’t recommend a bus as less crowded just because data is missing.
+<picture><source media="(max-width: 540px)" srcset="scrapbook/notes-mobile.svg" /><img src="scrapbook/notes.svg" width="100%" alt="IntrusionX: 4th of 101 teams. GitHub snapshot on 24 Dec 2026: 10 merged public PRs across 6 repos, 30 public repositories." /></picture>
+
+<sub>Public GitHub stats as of 24 Dec 2026 · [Merged pull requests](https://github.com/search?q=author%3Adevansh-g10+is%3Apr+is%3Amerged&type=pullrequests) · [Repositories](https://github.com/devansh-g10?tab=repositories)</sub>
 
 [Selected projects](#selected-projects) · [Technical skills](#technical-skills) · [GitHub activity](#github-activity) · [Contact](#contact)
 
 ## About me
+
+In [CrowdSense](https://github.com/devansh-g10/CrowdSense), a missing passenger count could make a bus look empty. I [wrote tests](https://github.com/devansh-g10/CrowdSense/blob/main/tests/test_journey_crowding.py) to keep the journey planner from recommending that bus as less crowded.
+
+<details>
+<summary>View my animated intro</summary>
+
+<p align="center">
+  <picture><source media="(max-width: 540px)" srcset="assets/banners/hero-mobile.svg" /><img src="assets/banners/hero.svg" width="100%" alt="Devansh Maheshwari, B.Tech CSE student at GLA University, Mathura. I contribute to open source, build and test Python APIs, fix mobile layouts, explore computer vision and machine learning, and practice algorithms in Java." /></picture>
+</p>
+
+</details>
 
 <picture><source media="(max-width: 540px)" srcset="assets/animations/terminal-mobile.svg" /><img src="assets/animations/terminal.svg" width="100%" alt="I study computer science and engineering. I’m interested in computer vision, backend APIs and algorithms. I’m learning system design and how to test machine learning pipelines. I’d like to help maintain open-source Python tools." /></picture>
 
