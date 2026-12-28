@@ -57,17 +57,9 @@
 
 <picture><source media="(max-width: 540px)" srcset="scrapbook/skills-mobile.svg" /><img src="scrapbook/skills.svg" width="100%" alt="AI &amp; Machine Learning. Regression, Classification, TensorFlow, Keras, Scikit-learn. Programming Languages. Python, Java, JavaScript. Data Science. NumPy, Pandas, Matplotlib, Seaborn, Data Analysis. Web Development. React, Next.js, FastAPI, Node.js, Express.js, Tailwind CSS, Three.js, GSAP. Databases. PostgreSQL, MongoDB, MySQL, Redis, Prisma. Developer Tools. Git, GitHub, Vite, BullMQ, ESLint." /></picture>
 
-<a name="milestones"></a>
-
-<picture><source media="(max-width: 540px)" srcset="scrapbook/4-mobile.svg" /><img src="scrapbook/4.svg" width="100%" alt="Milestones" /></picture>
-
-<a href="https://www.linkedin.com/posts/devansh-maheshwari-59b46a219_intrusionx-glauniversity-machinelearning-activity-7449499636446285824-9NfT"><picture><source media="(max-width: 540px)" srcset="scrapbook/award-mobile.svg" /><img src="scrapbook/award.svg" width="100%" alt="INTRUSIONX. 4th place. Our team placed fourth with ForenSight-AI." /></picture></a>
-
-<a href="https://www.coursera.org/account/accomplishments/specialization/4V8F3DM9WCFJ"><picture><source media="(max-width: 540px)" srcset="scrapbook/course-mobile.svg" /><img src="scrapbook/course.svg" width="100%" alt="Machine Learning Specialization. ML. I completed Andrew Ng’s specialization." /></picture></a>
-
 <a name="github-activity"></a>
 
-<picture><source media="(max-width: 540px)" srcset="scrapbook/5-mobile.svg" /><img src="scrapbook/5.svg" width="100%" alt="GitHub activity" /></picture>
+<picture><source media="(max-width: 540px)" srcset="scrapbook/4-mobile.svg" /><img src="scrapbook/4.svg" width="100%" alt="GitHub activity" /></picture>
 
 <a href="https://github.com/devansh-g10?tab=repositories"><picture><source media="(max-width: 540px)" srcset="assets/stats/repositories-mobile.svg" /><img src="assets/stats/repositories.svg" width="100%" alt="Public repositories, stars and language share by bytes." /></picture></a>
 
