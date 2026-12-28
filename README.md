@@ -9,7 +9,7 @@
 
 <picture><source media="(max-width: 540px)" srcset="scrapbook/notes-mobile.svg" /><img src="scrapbook/notes.svg" width="100%" alt="IntrusionX rank 4. Daily GitHub totals for merged public PRs, repositories with merges and public repositories." /></picture>
 
-<a href="https://github.com/search?q=author%3Adevansh-g10+is%3Apr+is%3Amerged&type=pullrequests"><picture><source media="(max-width: 540px)" srcset="scrapbook/snapshot-mobile.svg" /><img src="scrapbook/snapshot.svg" width="100%" alt="Daily GitHub statistics. View merged pull requests." /></picture></a>
+
 
 <p align="center">
   <a href="#selected-projects"><img src="scrapbook/jump-0.svg" width="24%" alt="Projects" /></a>
@@ -69,9 +69,4 @@
 
 <a href="https://github.com/devansh-g10"><picture><source media="(max-width: 540px)" srcset="scrapbook/contact-mobile.svg" /><img src="scrapbook/contact.svg" width="100%" alt="Get in touch with Devansh Maheshwari. Visit my GitHub profile." /></picture></a>
 
-<p align="center">
-  <a href="https://devanshmaheshwari.vercel.app/"><img src="scrapbook/portfolio.svg" width="24%" alt="My portfolio" /></a>
-  <a href="https://www.linkedin.com/in/devansh-maheshwari-59b46a219/"><img src="scrapbook/linkedin.svg" width="24%" alt="LinkedIn" /></a>
-  <a href="https://leetcode.com/u/Devansh_Maheshwari13/"><img src="scrapbook/leetcode.svg" width="24%" alt="LeetCode" /></a>
-  <a href="mailto:devanshmaheshwari3011@gmail.com"><img src="scrapbook/email.svg" width="24%" alt="Email me" /></a>
-</p>
+
