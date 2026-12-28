@@ -55,7 +55,7 @@
 
 <picture><source media="(max-width: 540px)" srcset="scrapbook/3-mobile.svg" /><img src="scrapbook/3.svg" width="100%" alt="My toolkit" /></picture>
 
-<picture><source media="(max-width: 540px)" srcset="scrapbook/skills-mobile.svg" /><img src="scrapbook/skills.svg" width="100%" alt="Java, Python, JavaScript, TypeScript, SQL. scikit-learn, OpenCV, PyTorch, pandas, NumPy, Jupyter. React, Vite, Tailwind CSS. FastAPI, Flask, Express. PostgreSQL, MySQL, DuckDB, MongoDB. Vercel, GitHub Pages, Git, GitHub Actions and Node.js tests." /></picture>
+<picture><source media="(max-width: 540px)" srcset="scrapbook/skills-mobile.svg" /><img src="scrapbook/skills.svg" width="100%" alt="AI &amp; Machine Learning. Regression, Classification, TensorFlow, Keras, Scikit-learn. Programming Languages. Python, Java, JavaScript. Data Science. NumPy, Pandas, Matplotlib, Seaborn, Data Analysis. Web Development. React, Next.js, FastAPI, Node.js, Express.js, Tailwind CSS, Three.js, GSAP. Databases. PostgreSQL, MongoDB, MySQL, Redis, Prisma. Developer Tools. Git, GitHub, Vite, BullMQ, ESLint." /></picture>
 
 <a name="milestones"></a>
 
