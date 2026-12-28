@@ -11,12 +11,6 @@
 
 
 
-<p align="center">
-  <a href="#selected-projects"><img src="scrapbook/jump-0.svg" width="24%" alt="Projects" /></a>
-  <a href="#technical-skills"><img src="scrapbook/jump-1.svg" width="24%" alt="Skills" /></a>
-  <a href="#github-activity"><img src="scrapbook/jump-2.svg" width="24%" alt="Activity" /></a>
-  <a href="#contact"><img src="scrapbook/jump-3.svg" width="24%" alt="Contact" /></a>
-</p>
 
 <a href="https://github.com/devansh-g10/CrowdSense/blob/main/tests/test_journey_crowding.py"><picture><source media="(max-width: 540px)" srcset="scrapbook/about-mobile.svg" /><img src="scrapbook/about.svg" width="100%" alt="About me. I study computer science and engineering, explore system design and test ML pipelines. Read my CrowdSense tests for missing passenger counts." /></picture></a>
 
