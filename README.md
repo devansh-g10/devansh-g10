@@ -24,18 +24,15 @@
 
 <picture><source media="(max-width: 540px)" srcset="scrapbook/1-mobile.svg" /><img src="scrapbook/1.svg" width="100%" alt="Selected projects" /></picture>
 
+<a href="https://github.com/devansh-g10/borderGuard-AI"><picture><source media="(max-width: 540px)" srcset="scrapbook/guard-mobile.svg" /><img src="scrapbook/guard.svg" width="100%" alt="BorderGuard AI. BorderGuard AI tracks movement in live video and alerts operators when someone crosses a virtual fence. YOLO   /   OpenCV   /   FastAPI   /   React. Open repository." /></picture></a>
+
 <a href="https://github.com/devansh-g10/CrowdSense"><picture><source media="(max-width: 540px)" srcset="scrapbook/crowd-mobile.svg" /><img src="scrapbook/crowd.svg" width="100%" alt="CrowdSense. I used Delhi bus schedules and ticket records to rank routes by travel time, transfers and estimated crowding. Python   /   DuckDB   /   FastAPI   /   React. Open repository." /></picture></a>
 
-<a href="https://github.com/devansh-g10/Smart-Attendence"><picture><source media="(max-width: 540px)" srcset="scrapbook/attend-mobile.svg" /><img src="scrapbook/attend.svg" width="100%" alt="Smart Attendance. I built a face recognition app that checks for an existing record before marking a student present for the day. Python   /   OpenCV   /   Flask   /   MySQL. Open repository." /></picture></a>
+<a href="https://github.com/devansh-g10/AI-Powered-Personalized-Learning-Path-Recommender"><picture><source media="(max-width: 540px)" srcset="scrapbook/path-mobile.svg" /><img src="scrapbook/path.svg" width="100%" alt="PathAI. PathAI compares your skills with your goals to find gaps and recommend courses, projects and milestones. TypeScript   /   React   /   LangChain   /   Redis. Open repository." /></picture></a>
 
-<a href="https://github.com/devansh-g10/ForenSight-AI"><picture><source media="(max-width: 540px)" srcset="scrapbook/foren-mobile.svg" /><img src="scrapbook/foren.svg" width="100%" alt="ForenSight-AI. We combined text recognition with JPEG compression analysis to flag possible edits in scanned IDs for review. PyTorch   /   OpenCV   /   Tesseract   /   FastAPI. Open repository." /></picture></a>
-
-<a href="https://github.com/devansh-g10/code-quest"><picture><source media="(max-width: 540px)" srcset="scrapbook/quest-mobile.svg" /><img src="scrapbook/quest.svg" width="100%" alt="Code Quest. I built a coding platform with a code editor, guided projects and a 30-day programming challenge. React   /   Vite   /   Express   /   MongoDB. Open repository." /></picture></a>
-
-<a href="https://github.com/devansh-g10/AI-Powered-Personalized-Learning-Path-Recommender"><picture><source media="(max-width: 540px)" srcset="scrapbook/path-mobile.svg" /><img src="scrapbook/path.svg" width="100%" alt="PathAI. I built a learning path recommender to help learners decide what to study next. Personalized learning. Open repository." /></picture></a>
+<a href="https://github.com/devansh-g10/CropShield-AI"><picture><source media="(max-width: 540px)" srcset="scrapbook/crop-mobile.svg" /><img src="scrapbook/crop.svg" width="100%" alt="CropShield AI. Farmers can upload a leaf photo to identify likely crop diseases and get treatment suggestions. Python   /   TensorFlow   /   FastAPI   /   React. Open repository." /></picture></a>
 
 <p align="center">
-  <a href="https://github.com/devansh-g10/code-quest"><img src="scrapbook/try-quest.svg" width="49%" alt="Code Quest repository" /></a>
   <a href="https://ai-powered-personalized-learning-pa-lilac.vercel.app/"><img src="scrapbook/try-path.svg" width="49%" alt="Sign in to PathAI" /></a>
 </p>
 
