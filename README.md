@@ -32,9 +32,7 @@
 
 <a href="https://github.com/devansh-g10/CropShield-AI"><picture><source media="(max-width: 540px)" srcset="scrapbook/crop-mobile.svg" /><img src="scrapbook/crop.svg" width="100%" alt="CropShield AI. Farmers can upload a leaf photo to identify likely crop diseases and get treatment suggestions. Python   /   TensorFlow   /   FastAPI   /   React. Open repository." /></picture></a>
 
-<p align="center">
-  <a href="https://ai-powered-personalized-learning-pa-lilac.vercel.app/"><img src="scrapbook/try-path.svg" width="49%" alt="Sign in to PathAI" /></a>
-</p>
+
 
 <a name="open-source-contributions"></a>
 
